@@ -1,0 +1,103 @@
+body{
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #FA8072;
+    color: #1B1F4B;
+}
+
+/* Шапка сторінки */
+.page-header{
+    padding: 32px 20px 8px;
+    text-align: center;
+}
+.page-title{
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+.page-subtitle{
+    margin: 8px 0 0;
+    font-size: 15px;
+}
+
+/* Блок про один фільм */
+.block{
+    padding: 24px 20px 48px;
+}
+.block-title{
+    margin: 0 0 24px;
+    font-size: 44px;
+    font-weight: 400;
+    text-align: center;
+    color: #1B1F4B;
+}
+
+/* Спільний контейнер для відео, тексту, фото та аудіо */
+.content{
+    position: relative;      /* відносно нього розміщуємо .music */
+    width: 900px;
+    height: 400px;
+    margin: 0 auto;
+    padding: 30px;
+    box-sizing: border-box;
+    background: #8E3A2B;
+}
+.block-2 .content{ background: #2F3E5C; }
+.block-3 .content{ background: #3E5B2F; }
+
+/* Відео (ліворуч) */
+.film{
+    display: inline-block;
+    width: 440px;
+    height: 340px;
+    vertical-align: top;
+}
+.film iframe{
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Музика: текст, фото й аудіо (праворуч) */
+.music{
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    width: 370px;
+    text-align: center;
+}
+.music-text{
+    display: inline-block;
+    margin: 0 0 12px;
+    font-size: 12px;
+    line-height: 17px;
+    color: #FFB15C;
+}
+.music-photo{
+    display: inline-block;
+    width: 120px;
+    height: 150px;
+    object-fit: cover;
+    border: 3px solid #FFB15C;
+}
+.track-name{
+    display: inline-block;
+    width: 100%;
+    margin: 8px 0;
+    font-size: 13px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+.music audio{
+    display: inline-block;
+    width: 100%;
+}
+
+/* Підвал */
+.footer{
+    padding: 0 20px 32px;
+    text-align: center;
+    font-size: 12px;
+}
